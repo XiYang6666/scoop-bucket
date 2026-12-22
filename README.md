@@ -7,6 +7,7 @@ scoop bucket add xiyang6666 https://github.com/XiYang6666/scoop-bucket
 scoop install xiyang6666/b-launcher
 scoop install xiyang6666/b-music
 scoop install xiyang6666/ebook-meta-editor
+scoop install xiyang6666/esp-idf
 ```
 
 | Package | Windows | Source |
@@ -14,15 +15,34 @@ scoop install xiyang6666/ebook-meta-editor
 | [b-launcher](https://github.com/bi-software/b-launcher) | x64, ARM64 | Stable GitHub release |
 | [b-music](https://github.com/bi-software/b-music) | x64 | Successful push to `master` via [nightly.link](https://nightly.link/) |
 | [ebook-meta-editor](https://github.com/o0Zz/EBookMetaEditor) | AnyCPU (.NET Framework 4.8) | Stable GitHub release |
+| [esp-idf](https://github.com/espressif/esp-idf) | x64 | Stable SDK archive with submodules and Espressif build tools |
 
-Each app has a Start menu shortcut and a command matching its package name. Close the apps before upgrading. Include only installed packages in the second command.
+Each package provides a command matching its name. The desktop apps also have Start menu shortcuts. Close the apps and any active ESP-IDF shells before upgrading. Include only installed packages in the second command.
 
 ```powershell
 scoop update
-scoop update b-launcher b-music ebook-meta-editor
+scoop update b-launcher b-music ebook-meta-editor esp-idf
 ```
 
 B Music is a development build. Its version combines the UTC build date and GitHub artifact ID. GitHub expires artifacts, so older builds may become unavailable. The bucket does not redistribute executables. Scoop checks each download against the upstream SHA256.
+
+## ESP-IDF
+
+Keep spaces out of both the Scoop and project paths. Make sure Git or MinGit is on `PATH`. The first install needs several gigabytes for the SDK, compilers for all supported targets, and Python dependencies. Scoop verifies the SDK archive. The installer uses `main/uv` for a private Python 3.13 and runs Espressif's `idf_tools.py` to install the toolchains and core Python packages.
+
+The installer defaults to PyPI for Python packages. To select a mirror, set `PIP_INDEX_URL` in the shell before installation. Your pip configuration is left unchanged.
+
+Open PowerShell in an ESP-IDF project directory. The first command activates the SDK for the current session.
+
+```powershell
+esp-idf
+idf.py --version
+idf.py build
+```
+
+You can also activate the SDK and run a command in one step with `esp-idf build`. To find the SDK root for an IDE, run `Join-Path (scoop prefix esp-idf) sdk`.
+
+Each SDK version has its own virtual environment. Scoop keeps the managed Python, toolchains, and download cache under `persist\esp-idf`, separate from `~\.espressif`. Use `scoop uninstall -p esp-idf` to remove that data as well.
 
 ## Maintenance
 

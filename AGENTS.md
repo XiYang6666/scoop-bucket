@@ -7,6 +7,7 @@ This Scoop bucket hosts manifests. Executables stay upstream. No build is requir
 - `bucket/` holds one JSON manifest per app. Use top-level `url` and `hash` for a shared download or `architecture` for platform-specific downloads.
 - `scripts/sources.json` maps manifest names to GitHub repositories and their release assets or workflow artifacts.
 - `scripts/update.py` reads the configured sources and updates versions, download URLs, and SHA256 hashes.
+- `scripts/<name>/` holds package-specific PowerShell helpers. Resolve them relative to the installed bucket or local checkout so a custom bucket alias works.
 - `.github/workflows/update.yml` runs the updater every six hours or on manual dispatch. It stages changes to tracked JSON manifests under `bucket/`.
 
 When adding a package, document it in `README.md` using the `xiyang6666` bucket alias. For automatic updates, add the manifest name without `.json` to `scripts/sources.json`. Keep package-specific repositories, filenames, workflows, and branches in that file.

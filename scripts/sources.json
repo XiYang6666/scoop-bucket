@@ -17,5 +17,11 @@
     "ebook-meta-editor": {
         "repo": "o0Zz/EBookMetaEditor",
         "assets": "EBookMetaEditor.exe"
+    },
+    "esp-idf": {
+        "repo": "espressif/esp-idf",
+        "assets": {
+            "64bit": "esp-idf-{tag}.zip#/esp-idf.archive"
+        }
     }
 }
