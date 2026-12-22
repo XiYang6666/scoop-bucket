@@ -1,0 +1,21 @@
+{
+    "b-launcher": {
+        "repo": "bi-software/b-launcher",
+        "assets": {
+            "64bit": "b-launcher-windows-x64.exe#/b-launcher.exe",
+            "arm64": "b-launcher-windows-arm64.exe#/b-launcher.exe"
+        }
+    },
+    "b-music": {
+        "repo": "bi-software/b-music",
+        "workflow": "build.yml",
+        "branch": "master",
+        "assets": {
+            "64bit": "b-music-windows-x86_64"
+        }
+    },
+    "ebook-meta-editor": {
+        "repo": "o0Zz/EBookMetaEditor",
+        "assets": "EBookMetaEditor.exe"
+    }
+}

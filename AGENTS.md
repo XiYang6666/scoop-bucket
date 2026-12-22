@@ -4,11 +4,12 @@
 
 This Scoop bucket hosts manifests. Executables stay upstream. No build is required.
 
-- `bucket/` holds one JSON manifest per app. B Launcher tracks stable x64 and ARM64 releases. B Music tracks x64 artifacts from successful pushes to `master`.
-- `scripts/update.py` reads GitHub metadata and updates versions, download URLs, and SHA256 hashes.
-- `.github/workflows/update.yml` runs the updater every six hours or on manual dispatch. It explicitly lists the manifests to stage.
+- `bucket/` holds one JSON manifest per app. Use top-level `url` and `hash` for a shared download or `architecture` for platform-specific downloads.
+- `scripts/sources.json` maps manifest names to GitHub repositories and their release assets or workflow artifacts.
+- `scripts/update.py` reads the configured sources and updates versions, download URLs, and SHA256 hashes.
+- `.github/workflows/update.yml` runs the updater every six hours or on manual dispatch. It stages changes to tracked JSON manifests under `bucket/`.
 
-When adding a package, document it in `README.md` using the `xiyang6666` bucket alias. For automatic updates, register the package in `scripts/update.py` and add its path to the workflow’s `git add` command.
+When adding a package, document it in `README.md` using the `xiyang6666` bucket alias. For automatic updates, add the manifest name without `.json` to `scripts/sources.json`. Keep package-specific repositories, filenames, workflows, and branches in that file.
 
 ## Local Development
 
