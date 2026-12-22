@@ -14,6 +14,13 @@
             "64bit": "b-music-windows-x86_64"
         }
     },
+    "disc-image-studio": {
+        "repo": "JiaFeiMiao-K-Cat/DiscImageStudio",
+        "assets": {
+            "64bit": "DiscImageStudio-{tag}-win-x64.exe#/disc-image-studio.exe",
+            "arm64": "DiscImageStudio-{tag}-win-arm64.exe#/disc-image-studio.exe"
+        }
+    },
     "ebook-meta-editor": {
         "repo": "o0Zz/EBookMetaEditor",
         "assets": "EBookMetaEditor.exe"

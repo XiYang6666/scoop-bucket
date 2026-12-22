@@ -6,6 +6,7 @@ Add the bucket once, then install the packages you want.
 scoop bucket add xiyang6666 https://github.com/XiYang6666/scoop-bucket
 scoop install xiyang6666/b-launcher
 scoop install xiyang6666/b-music
+scoop install xiyang6666/disc-image-studio
 scoop install xiyang6666/ebook-meta-editor
 scoop install xiyang6666/esp-idf
 ```
@@ -14,6 +15,7 @@ scoop install xiyang6666/esp-idf
 | --- | --- | --- |
 | [b-launcher](https://github.com/bi-software/b-launcher) | x64, ARM64 | Stable GitHub release |
 | [b-music](https://github.com/bi-software/b-music) | x64 | Successful push to `master` via [nightly.link](https://nightly.link/) |
+| [disc-image-studio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) | x64, ARM64 | Stable GitHub release |
 | [ebook-meta-editor](https://github.com/o0Zz/EBookMetaEditor) | AnyCPU (.NET Framework 4.8) | Stable GitHub release |
 | [esp-idf](https://github.com/espressif/esp-idf) | x64 | Stable SDK archive with submodules and Espressif build tools |
 
@@ -21,7 +23,7 @@ Each package provides a command matching its name. The desktop apps also have St
 
 ```powershell
 scoop update
-scoop update b-launcher b-music ebook-meta-editor esp-idf
+scoop update b-launcher b-music disc-image-studio ebook-meta-editor esp-idf
 ```
 
 B Music is a development build. Its version combines the UTC build date and GitHub artifact ID. GitHub expires artifacts, so older builds may become unavailable. The bucket does not redistribute executables. Scoop checks each download against the upstream SHA256.
