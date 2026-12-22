@@ -46,6 +46,8 @@ You can also activate the SDK and run a command in one step with `esp-idf build`
 
 Each SDK version has its own virtual environment. Scoop keeps the managed Python, toolchains, and download cache under `persist\esp-idf`, separate from `~\.espressif`. Use `scoop uninstall -p esp-idf` to remove that data as well.
 
+In CLion, set the toolchain **Environment file** to `shims\esp-idf.ps1` in your Scoop directory.
+
 ## Maintenance
 
 GitHub Actions checks every six hours. Run **Update Scoop manifests** manually or use `python scripts/update.py` with Python 3.10+. The workflow needs permission to push to the default branch. For local API rate limits, set `GH_TOKEN` in the environment.
