@@ -67,7 +67,7 @@ def update(name, source):
     if tuple(map(int, version.split("."))) < tuple(map(int, manifest["version"].split("."))):
         raise ValueError(f"Refusing downgrade of {name}")
     manifest.update(version=version, architecture=builds)
-    path.write_text(json.dumps(manifest, indent=4) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(manifest, indent=4) + "\n", encoding="utf-8", newline="\n")
     print(name, version)
 
 
