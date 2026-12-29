@@ -1,6 +1,6 @@
 {
     "version": "1.0.0",
-    "description": "A third-party Pixiv client built with Flutter that supports direct connections (no proxy required) and viewing animated images (GIFs)",
+    "description": "Third-party client for Pixiv rankings, search, and bookmarks",
     "homepage": "https://github.com/paditianxiu/pexiov_flutter",
     "license": "AGPL-3.0",
     "architecture": {
