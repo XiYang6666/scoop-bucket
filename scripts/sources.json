@@ -31,10 +31,16 @@
             "64bit": "esp-idf-{tag}.zip#/esp-idf.archive"
         }
     },
-    "pexiov-flutter":{
+    "pexiov-flutter": {
         "repo": "paditianxiu/pexiov_flutter",
-        "assets":{
+        "assets": {
             "64bit": "pexiov-windows-x64.zip"
+        }
+    },
+    "pixez": {
+        "repo": "Notsfsssf/pixez-flutter",
+        "assets": {
+            "64bit": "windows-x86_64-release.zip"
         }
     }
 }
