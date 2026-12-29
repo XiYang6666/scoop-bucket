@@ -4,11 +4,7 @@ Add the bucket once, then install the packages you want.
 
 ```powershell
 scoop bucket add xiyang6666 https://github.com/XiYang6666/scoop-bucket
-scoop install xiyang6666/b-launcher
-scoop install xiyang6666/b-music
-scoop install xiyang6666/disc-image-studio
-scoop install xiyang6666/ebook-meta-editor
-scoop install xiyang6666/esp-idf
+scoop install xiyang6666/<package name>
 ```
 
 | Package | Windows | Source |
@@ -18,6 +14,8 @@ scoop install xiyang6666/esp-idf
 | [disc-image-studio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) | x64, ARM64 | Stable GitHub release |
 | [ebook-meta-editor](https://github.com/o0Zz/EBookMetaEditor) | AnyCPU (.NET Framework 4.8) | Stable GitHub release |
 | [esp-idf](https://github.com/espressif/esp-idf) | x64 | Stable SDK archive with submodules and Espressif build tools |
+| [pexiov-flutter](https://github.com/paditianxiu/pexiov_flutter) | x64 | A third-party Pixiv client built with Flutter that supports direct connections (no proxy required) and viewing animated images (GIFs) |
+| [pixez](https://github.com/Notsfsssf/pixez-flutter) | x64 | A third-party Pixiv client built with Flutter that supports direct connections (no proxy required) and viewing animated images (GIFs) |
 
 Each package provides a command matching its name. The desktop apps also have Start menu shortcuts. Close the apps and any active ESP-IDF shells before upgrading. Include only installed packages in the second command.
 
