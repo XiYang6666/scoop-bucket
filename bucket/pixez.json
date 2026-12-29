@@ -1,6 +1,6 @@
 {
     "version": "0.9.115",
-    "description": "A third-party Pixiv client built with Flutter that supports direct connections (no proxy required) and viewing animated images (GIFs).",
+    "description": "A third-party Pixiv client built with Flutter that supports direct connections (no proxy required) and viewing animated images (GIFs)",
     "homepage": "https://github.com/Notsfsssf/pixez-flutter",
     "license": "GPL-3.0",
     "architecture": {
